@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: grpc-client
+
+server:
+  port: 8181
+
+#grpc:
+#  client:
+#    grpc-server:
+#      address: "static://localhost:9090"
+#      enable-keep-alive: true
+#      negotiation-type: plaintext
+
